@@ -1,0 +1,26 @@
+entity_id,entity_name,segment,priority_score,avg_risk_score,avg_quality_score,estimated_impact
+WOR025,Workflow 25,Core,90.41,49.4,81.0,775318
+WOR032,Workflow 32,Core,89.49,53.2,79.9,718338
+WOR006,Workflow 6,Growth,81.38,52.2,79.8,605475
+WOR011,Workflow 11,Growth,79.41,51.5,79.8,583469
+WOR022,Workflow 22,Growth,78.80,54.5,79.9,544941
+WOR003,Workflow 3,Core,78.36,50.3,80.8,583766
+WOR029,Workflow 29,Strategic,78.02,51.8,78.9,553909
+WOR024,Workflow 24,Growth,77.54,48.0,79.5,587831
+WOR031,Workflow 31,Strategic,77.28,50.2,81.1,570448
+WOR013,Workflow 13,Growth,74.68,52.4,80.1,504438
+WOR002,Workflow 2,Strategic,74.64,52.8,79.8,498358
+WOR001,Workflow 1,Watch,74.32,54.3,78.9,474793
+WOR018,Workflow 18,Growth,74.27,50.5,80.7,520800
+WOR005,Workflow 5,Core,73.55,48.2,80.1,528659
+WOR023,Workflow 23,Watch,73.03,50.6,81.2,502960
+WOR004,Workflow 4,Strategic,72.59,49.0,79.5,503271
+WOR026,Workflow 26,Strategic,69.82,52.5,81.3,437559
+WOR030,Workflow 30,Growth,69.14,53.2,80.9,418317
+WOR020,Workflow 20,Watch,68.73,51.8,79.9,420636
+WOR016,Workflow 16,Core,68.62,51.9,81.4,425559
+WOR010,Workflow 10,Growth,65.73,49.4,80.0,399080
+WOR017,Workflow 17,Growth,65.27,48.0,80.9,410359
+WOR015,Workflow 15,Watch,64.35,53.9,80.5,337372
+WOR019,Workflow 19,Watch,64.30,51.1,78.4,353153
+WOR027,Workflow 27,Watch,63.90,47.7,80.3,390201
