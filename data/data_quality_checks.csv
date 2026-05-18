@@ -1,0 +1,145 @@
+check_id,experiment_id,check_name,definition,status,score,owner
+CHK-EXP001-SIG,EXP001,Signal freshness,Signals updated inside 24 hours,Pass,78.0,Growth engineering
+CHK-EXP001-IDE,EXP001,Identity match,Lead and account identity resolved,Pass,91.9,Growth engineering
+CHK-EXP001-ROU,EXP001,Routing completeness,Owner and next step available,Pass,99.0,Growth engineering
+CHK-EXP001-CON,EXP001,Consent coverage,Contact policy and region rules satisfied,Pass,91.2,Growth engineering
+CHK-EXP001-CRM,EXP001,CRM sync,Experiment events visible in CRM,Pass,90.2,Data systems
+CHK-EXP001-ATT,EXP001,Attribution join,"Campaign, worker, and opportunity IDs linked",Warn,68.4,Data systems
+CHK-EXP002-SIG,EXP002,Signal freshness,Signals updated inside 24 hours,Pass,88.0,Growth engineering
+CHK-EXP002-IDE,EXP002,Identity match,Lead and account identity resolved,Pass,89.3,Growth engineering
+CHK-EXP002-ROU,EXP002,Routing completeness,Owner and next step available,Pass,99.0,Growth engineering
+CHK-EXP002-CON,EXP002,Consent coverage,Contact policy and region rules satisfied,Pass,81.1,Growth engineering
+CHK-EXP002-CRM,EXP002,CRM sync,Experiment events visible in CRM,Fail,58.8,Data systems
+CHK-EXP002-ATT,EXP002,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,89.4,Data systems
+CHK-EXP003-SIG,EXP003,Signal freshness,Signals updated inside 24 hours,Pass,93.7,Growth engineering
+CHK-EXP003-IDE,EXP003,Identity match,Lead and account identity resolved,Fail,54.5,Growth engineering
+CHK-EXP003-ROU,EXP003,Routing completeness,Owner and next step available,Pass,92.8,Growth engineering
+CHK-EXP003-CON,EXP003,Consent coverage,Contact policy and region rules satisfied,Pass,86.6,Growth engineering
+CHK-EXP003-CRM,EXP003,CRM sync,Experiment events visible in CRM,Pass,92.9,Data systems
+CHK-EXP003-ATT,EXP003,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,99.0,Data systems
+CHK-EXP004-SIG,EXP004,Signal freshness,Signals updated inside 24 hours,Pass,94.9,Growth engineering
+CHK-EXP004-IDE,EXP004,Identity match,Lead and account identity resolved,Fail,49.6,Growth engineering
+CHK-EXP004-ROU,EXP004,Routing completeness,Owner and next step available,Pass,86.0,Growth engineering
+CHK-EXP004-CON,EXP004,Consent coverage,Contact policy and region rules satisfied,Pass,80.6,Growth engineering
+CHK-EXP004-CRM,EXP004,CRM sync,Experiment events visible in CRM,Pass,76.0,Data systems
+CHK-EXP004-ATT,EXP004,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,82.7,Data systems
+CHK-EXP005-SIG,EXP005,Signal freshness,Signals updated inside 24 hours,Pass,75.1,Growth engineering
+CHK-EXP005-IDE,EXP005,Identity match,Lead and account identity resolved,Warn,74.7,Growth engineering
+CHK-EXP005-ROU,EXP005,Routing completeness,Owner and next step available,Pass,99.0,Growth engineering
+CHK-EXP005-CON,EXP005,Consent coverage,Contact policy and region rules satisfied,Pass,91.1,Growth engineering
+CHK-EXP005-CRM,EXP005,CRM sync,Experiment events visible in CRM,Pass,89.5,Data systems
+CHK-EXP005-ATT,EXP005,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,92.7,Data systems
+CHK-EXP006-SIG,EXP006,Signal freshness,Signals updated inside 24 hours,Fail,40.1,Growth engineering
+CHK-EXP006-IDE,EXP006,Identity match,Lead and account identity resolved,Pass,90.6,Growth engineering
+CHK-EXP006-ROU,EXP006,Routing completeness,Owner and next step available,Pass,88.0,Growth engineering
+CHK-EXP006-CON,EXP006,Consent coverage,Contact policy and region rules satisfied,Pass,86.0,Growth engineering
+CHK-EXP006-CRM,EXP006,CRM sync,Experiment events visible in CRM,Pass,93.6,Data systems
+CHK-EXP006-ATT,EXP006,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,86.6,Data systems
+CHK-EXP007-SIG,EXP007,Signal freshness,Signals updated inside 24 hours,Pass,82.6,Growth engineering
+CHK-EXP007-IDE,EXP007,Identity match,Lead and account identity resolved,Pass,94.2,Growth engineering
+CHK-EXP007-ROU,EXP007,Routing completeness,Owner and next step available,Pass,88.3,Growth engineering
+CHK-EXP007-CON,EXP007,Consent coverage,Contact policy and region rules satisfied,Pass,86.9,Growth engineering
+CHK-EXP007-CRM,EXP007,CRM sync,Experiment events visible in CRM,Warn,66.0,Data systems
+CHK-EXP007-ATT,EXP007,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,87.2,Data systems
+CHK-EXP008-SIG,EXP008,Signal freshness,Signals updated inside 24 hours,Pass,92.4,Growth engineering
+CHK-EXP008-IDE,EXP008,Identity match,Lead and account identity resolved,Pass,89.1,Growth engineering
+CHK-EXP008-ROU,EXP008,Routing completeness,Owner and next step available,Pass,86.5,Growth engineering
+CHK-EXP008-CON,EXP008,Consent coverage,Contact policy and region rules satisfied,Pass,91.2,Growth engineering
+CHK-EXP008-CRM,EXP008,CRM sync,Experiment events visible in CRM,Pass,95.9,Data systems
+CHK-EXP008-ATT,EXP008,Attribution join,"Campaign, worker, and opportunity IDs linked",Fail,52.9,Data systems
+CHK-EXP009-SIG,EXP009,Signal freshness,Signals updated inside 24 hours,Pass,94.8,Growth engineering
+CHK-EXP009-IDE,EXP009,Identity match,Lead and account identity resolved,Pass,85.6,Growth engineering
+CHK-EXP009-ROU,EXP009,Routing completeness,Owner and next step available,Pass,99.0,Growth engineering
+CHK-EXP009-CON,EXP009,Consent coverage,Contact policy and region rules satisfied,Pass,87.1,Growth engineering
+CHK-EXP009-CRM,EXP009,CRM sync,Experiment events visible in CRM,Fail,56.9,Data systems
+CHK-EXP009-ATT,EXP009,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,85.0,Data systems
+CHK-EXP010-SIG,EXP010,Signal freshness,Signals updated inside 24 hours,Pass,91.7,Growth engineering
+CHK-EXP010-IDE,EXP010,Identity match,Lead and account identity resolved,Pass,83.8,Growth engineering
+CHK-EXP010-ROU,EXP010,Routing completeness,Owner and next step available,Pass,90.3,Growth engineering
+CHK-EXP010-CON,EXP010,Consent coverage,Contact policy and region rules satisfied,Pass,96.2,Growth engineering
+CHK-EXP010-CRM,EXP010,CRM sync,Experiment events visible in CRM,Pass,90.4,Data systems
+CHK-EXP010-ATT,EXP010,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,88.9,Data systems
+CHK-EXP011-SIG,EXP011,Signal freshness,Signals updated inside 24 hours,Pass,79.6,Growth engineering
+CHK-EXP011-IDE,EXP011,Identity match,Lead and account identity resolved,Pass,97.3,Growth engineering
+CHK-EXP011-ROU,EXP011,Routing completeness,Owner and next step available,Pass,90.5,Growth engineering
+CHK-EXP011-CON,EXP011,Consent coverage,Contact policy and region rules satisfied,Pass,91.4,Growth engineering
+CHK-EXP011-CRM,EXP011,CRM sync,Experiment events visible in CRM,Fail,39.5,Data systems
+CHK-EXP011-ATT,EXP011,Attribution join,"Campaign, worker, and opportunity IDs linked",Fail,46.7,Data systems
+CHK-EXP012-SIG,EXP012,Signal freshness,Signals updated inside 24 hours,Pass,96.3,Growth engineering
+CHK-EXP012-IDE,EXP012,Identity match,Lead and account identity resolved,Pass,92.0,Growth engineering
+CHK-EXP012-ROU,EXP012,Routing completeness,Owner and next step available,Pass,96.8,Growth engineering
+CHK-EXP012-CON,EXP012,Consent coverage,Contact policy and region rules satisfied,Pass,97.0,Growth engineering
+CHK-EXP012-CRM,EXP012,CRM sync,Experiment events visible in CRM,Pass,89.0,Data systems
+CHK-EXP012-ATT,EXP012,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,88.5,Data systems
+CHK-EXP013-SIG,EXP013,Signal freshness,Signals updated inside 24 hours,Pass,86.3,Growth engineering
+CHK-EXP013-IDE,EXP013,Identity match,Lead and account identity resolved,Pass,99.0,Growth engineering
+CHK-EXP013-ROU,EXP013,Routing completeness,Owner and next step available,Pass,92.0,Growth engineering
+CHK-EXP013-CON,EXP013,Consent coverage,Contact policy and region rules satisfied,Fail,49.6,Growth engineering
+CHK-EXP013-CRM,EXP013,CRM sync,Experiment events visible in CRM,Pass,92.7,Data systems
+CHK-EXP013-ATT,EXP013,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,90.5,Data systems
+CHK-EXP014-SIG,EXP014,Signal freshness,Signals updated inside 24 hours,Pass,91.5,Growth engineering
+CHK-EXP014-IDE,EXP014,Identity match,Lead and account identity resolved,Fail,55.8,Growth engineering
+CHK-EXP014-ROU,EXP014,Routing completeness,Owner and next step available,Pass,95.1,Growth engineering
+CHK-EXP014-CON,EXP014,Consent coverage,Contact policy and region rules satisfied,Pass,98.1,Growth engineering
+CHK-EXP014-CRM,EXP014,CRM sync,Experiment events visible in CRM,Warn,55.9,Data systems
+CHK-EXP014-ATT,EXP014,Attribution join,"Campaign, worker, and opportunity IDs linked",Fail,42.5,Data systems
+CHK-EXP015-SIG,EXP015,Signal freshness,Signals updated inside 24 hours,Pass,99.0,Growth engineering
+CHK-EXP015-IDE,EXP015,Identity match,Lead and account identity resolved,Pass,95.2,Growth engineering
+CHK-EXP015-ROU,EXP015,Routing completeness,Owner and next step available,Warn,70.2,Growth engineering
+CHK-EXP015-CON,EXP015,Consent coverage,Contact policy and region rules satisfied,Pass,83.6,Growth engineering
+CHK-EXP015-CRM,EXP015,CRM sync,Experiment events visible in CRM,Pass,90.4,Data systems
+CHK-EXP015-ATT,EXP015,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,90.2,Data systems
+CHK-EXP016-SIG,EXP016,Signal freshness,Signals updated inside 24 hours,Pass,96.2,Growth engineering
+CHK-EXP016-IDE,EXP016,Identity match,Lead and account identity resolved,Pass,86.8,Growth engineering
+CHK-EXP016-ROU,EXP016,Routing completeness,Owner and next step available,Pass,80.9,Growth engineering
+CHK-EXP016-CON,EXP016,Consent coverage,Contact policy and region rules satisfied,Pass,82.0,Growth engineering
+CHK-EXP016-CRM,EXP016,CRM sync,Experiment events visible in CRM,Pass,89.0,Data systems
+CHK-EXP016-ATT,EXP016,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,95.0,Data systems
+CHK-EXP017-SIG,EXP017,Signal freshness,Signals updated inside 24 hours,Pass,82.9,Growth engineering
+CHK-EXP017-IDE,EXP017,Identity match,Lead and account identity resolved,Pass,87.2,Growth engineering
+CHK-EXP017-ROU,EXP017,Routing completeness,Owner and next step available,Pass,88.2,Growth engineering
+CHK-EXP017-CON,EXP017,Consent coverage,Contact policy and region rules satisfied,Pass,94.7,Growth engineering
+CHK-EXP017-CRM,EXP017,CRM sync,Experiment events visible in CRM,Pass,87.1,Data systems
+CHK-EXP017-ATT,EXP017,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,90.6,Data systems
+CHK-EXP018-SIG,EXP018,Signal freshness,Signals updated inside 24 hours,Pass,81.6,Growth engineering
+CHK-EXP018-IDE,EXP018,Identity match,Lead and account identity resolved,Pass,92.4,Growth engineering
+CHK-EXP018-ROU,EXP018,Routing completeness,Owner and next step available,Pass,91.4,Growth engineering
+CHK-EXP018-CON,EXP018,Consent coverage,Contact policy and region rules satisfied,Pass,99.0,Growth engineering
+CHK-EXP018-CRM,EXP018,CRM sync,Experiment events visible in CRM,Fail,45.1,Data systems
+CHK-EXP018-ATT,EXP018,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,96.3,Data systems
+CHK-EXP019-SIG,EXP019,Signal freshness,Signals updated inside 24 hours,Pass,90.3,Growth engineering
+CHK-EXP019-IDE,EXP019,Identity match,Lead and account identity resolved,Pass,76.3,Growth engineering
+CHK-EXP019-ROU,EXP019,Routing completeness,Owner and next step available,Pass,82.4,Growth engineering
+CHK-EXP019-CON,EXP019,Consent coverage,Contact policy and region rules satisfied,Warn,62.6,Growth engineering
+CHK-EXP019-CRM,EXP019,CRM sync,Experiment events visible in CRM,Pass,88.0,Data systems
+CHK-EXP019-ATT,EXP019,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,99.0,Data systems
+CHK-EXP020-SIG,EXP020,Signal freshness,Signals updated inside 24 hours,Pass,99.0,Growth engineering
+CHK-EXP020-IDE,EXP020,Identity match,Lead and account identity resolved,Pass,88.1,Growth engineering
+CHK-EXP020-ROU,EXP020,Routing completeness,Owner and next step available,Pass,85.6,Growth engineering
+CHK-EXP020-CON,EXP020,Consent coverage,Contact policy and region rules satisfied,Pass,91.7,Growth engineering
+CHK-EXP020-CRM,EXP020,CRM sync,Experiment events visible in CRM,Pass,97.4,Data systems
+CHK-EXP020-ATT,EXP020,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,93.8,Data systems
+CHK-EXP021-SIG,EXP021,Signal freshness,Signals updated inside 24 hours,Fail,52.9,Growth engineering
+CHK-EXP021-IDE,EXP021,Identity match,Lead and account identity resolved,Pass,93.3,Growth engineering
+CHK-EXP021-ROU,EXP021,Routing completeness,Owner and next step available,Pass,91.9,Growth engineering
+CHK-EXP021-CON,EXP021,Consent coverage,Contact policy and region rules satisfied,Pass,85.2,Growth engineering
+CHK-EXP021-CRM,EXP021,CRM sync,Experiment events visible in CRM,Pass,89.1,Data systems
+CHK-EXP021-ATT,EXP021,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,90.1,Data systems
+CHK-EXP022-SIG,EXP022,Signal freshness,Signals updated inside 24 hours,Pass,90.8,Growth engineering
+CHK-EXP022-IDE,EXP022,Identity match,Lead and account identity resolved,Pass,93.5,Growth engineering
+CHK-EXP022-ROU,EXP022,Routing completeness,Owner and next step available,Pass,88.5,Growth engineering
+CHK-EXP022-CON,EXP022,Consent coverage,Contact policy and region rules satisfied,Pass,84.7,Growth engineering
+CHK-EXP022-CRM,EXP022,CRM sync,Experiment events visible in CRM,Warn,62.8,Data systems
+CHK-EXP022-ATT,EXP022,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,78.4,Data systems
+CHK-EXP023-SIG,EXP023,Signal freshness,Signals updated inside 24 hours,Fail,52.2,Growth engineering
+CHK-EXP023-IDE,EXP023,Identity match,Lead and account identity resolved,Pass,93.8,Growth engineering
+CHK-EXP023-ROU,EXP023,Routing completeness,Owner and next step available,Pass,93.1,Growth engineering
+CHK-EXP023-CON,EXP023,Consent coverage,Contact policy and region rules satisfied,Fail,41.2,Growth engineering
+CHK-EXP023-CRM,EXP023,CRM sync,Experiment events visible in CRM,Fail,55.6,Data systems
+CHK-EXP023-ATT,EXP023,Attribution join,"Campaign, worker, and opportunity IDs linked",Pass,88.5,Data systems
+CHK-EXP024-SIG,EXP024,Signal freshness,Signals updated inside 24 hours,Pass,89.0,Growth engineering
+CHK-EXP024-IDE,EXP024,Identity match,Lead and account identity resolved,Warn,72.1,Growth engineering
+CHK-EXP024-ROU,EXP024,Routing completeness,Owner and next step available,Pass,90.8,Growth engineering
+CHK-EXP024-CON,EXP024,Consent coverage,Contact policy and region rules satisfied,Pass,92.7,Growth engineering
+CHK-EXP024-CRM,EXP024,CRM sync,Experiment events visible in CRM,Warn,74.4,Data systems
+CHK-EXP024-ATT,EXP024,Attribution join,"Campaign, worker, and opportunity IDs linked",Fail,48.9,Data systems

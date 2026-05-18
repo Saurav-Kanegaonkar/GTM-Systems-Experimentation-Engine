@@ -1,5 +1,5 @@
-signal,owner,status,finding,risk
-"Primary signal","Business","Fresh","Strong opportunity","High"
-"Quality check","Analytics","Watch","Definition gap","High"
-"Workflow","Operations","Fresh","Automation candidate","Medium"
-"Readout","Leadership","Fresh","No issue","Low"
+metric,value,definition
+Experiments modeled,24,"Structured GTM tests across motion, persona, ICP tier, and channel."
+Control leads,15786,Synthetic baseline cohort records generated from B2B GTM conversion assumptions.
+Treatment leads,16045,Synthetic treatment cohort records exposed to automation or playbook changes.
+Treatment pipeline,53058843,Modeled pipeline value based on opportunities and ICP tier deal ranges.

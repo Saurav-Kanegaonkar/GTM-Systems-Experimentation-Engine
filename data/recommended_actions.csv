@@ -1,181 +1,73 @@
-action_id,entity_id,action_type,effort_hours,expected_lift_pct,status
-ACT0001,WOR002,prioritize,7,4.2,Ready
-ACT0002,WOR030,escalate,31,10.3,Complete
-ACT0003,WOR031,automate,14,13.0,Complete
-ACT0004,WOR002,automate,36,7.9,Ready
-ACT0005,WOR017,escalate,36,23.9,Ready
-ACT0006,WOR019,escalate,18,20.7,In Review
-ACT0007,WOR021,validate,35,2.2,Ready
-ACT0008,WOR013,escalate,21,5.0,Complete
-ACT0009,WOR010,validate,34,9.3,Proposed
-ACT0010,WOR022,escalate,23,4.7,Proposed
-ACT0011,WOR011,escalate,8,14.1,In Review
-ACT0012,WOR006,automate,39,6.4,Proposed
-ACT0013,WOR029,automate,23,20.4,Proposed
-ACT0014,WOR002,prioritize,35,23.0,Proposed
-ACT0015,WOR007,automate,12,3.6,Ready
-ACT0016,WOR007,escalate,27,17.3,Proposed
-ACT0017,WOR008,escalate,36,14.2,Proposed
-ACT0018,WOR027,validate,8,4.6,Complete
-ACT0019,WOR016,validate,8,20.9,Ready
-ACT0020,WOR019,monitor,18,19.5,Complete
-ACT0021,WOR030,monitor,35,4.4,In Review
-ACT0022,WOR012,monitor,6,20.3,In Review
-ACT0023,WOR013,escalate,5,15.2,Ready
-ACT0024,WOR030,validate,18,5.7,Complete
-ACT0025,WOR021,escalate,29,6.2,Complete
-ACT0026,WOR023,escalate,41,3.6,Proposed
-ACT0027,WOR020,monitor,23,9.9,Proposed
-ACT0028,WOR025,validate,39,3.1,In Review
-ACT0029,WOR026,automate,14,23.0,Proposed
-ACT0030,WOR025,automate,17,23.4,In Review
-ACT0031,WOR029,monitor,33,11.1,Ready
-ACT0032,WOR030,prioritize,22,14.0,In Review
-ACT0033,WOR006,automate,34,11.5,Ready
-ACT0034,WOR013,validate,12,19.5,Proposed
-ACT0035,WOR005,automate,30,23.1,Complete
-ACT0036,WOR007,validate,25,9.6,Complete
-ACT0037,WOR023,prioritize,34,5.4,Complete
-ACT0038,WOR018,monitor,29,4.8,Ready
-ACT0039,WOR002,monitor,28,7.0,Proposed
-ACT0040,WOR004,validate,7,4.6,Ready
-ACT0041,WOR029,escalate,39,14.3,Complete
-ACT0042,WOR006,validate,7,8.9,Ready
-ACT0043,WOR004,escalate,28,13.9,Ready
-ACT0044,WOR031,automate,28,5.9,Ready
-ACT0045,WOR027,validate,20,21.4,Proposed
-ACT0046,WOR005,automate,18,7.7,Complete
-ACT0047,WOR016,automate,22,7.8,In Review
-ACT0048,WOR022,escalate,41,7.4,Ready
-ACT0049,WOR013,prioritize,31,15.7,Complete
-ACT0050,WOR020,validate,10,4.6,Complete
-ACT0051,WOR008,monitor,13,18.6,In Review
-ACT0052,WOR023,escalate,39,11.6,Complete
-ACT0053,WOR026,automate,23,19.0,In Review
-ACT0054,WOR002,monitor,19,13.9,In Review
-ACT0055,WOR030,monitor,15,18.1,Complete
-ACT0056,WOR028,monitor,13,16.7,Proposed
-ACT0057,WOR016,prioritize,41,10.9,Ready
-ACT0058,WOR026,monitor,39,11.2,Proposed
-ACT0059,WOR010,automate,38,16.3,Complete
-ACT0060,WOR001,monitor,29,7.9,Complete
-ACT0061,WOR019,automate,27,8.5,Ready
-ACT0062,WOR020,validate,42,10.5,In Review
-ACT0063,WOR028,escalate,38,3.6,In Review
-ACT0064,WOR009,validate,29,10.6,Complete
-ACT0065,WOR023,validate,14,17.4,Ready
-ACT0066,WOR002,prioritize,7,12.4,In Review
-ACT0067,WOR014,escalate,23,3.4,In Review
-ACT0068,WOR005,automate,37,13.0,Complete
-ACT0069,WOR003,monitor,19,11.8,Proposed
-ACT0070,WOR011,validate,12,15.5,In Review
-ACT0071,WOR026,validate,25,3.5,Ready
-ACT0072,WOR012,monitor,35,4.9,Ready
-ACT0073,WOR023,automate,31,22.3,Ready
-ACT0074,WOR024,monitor,5,2.4,Ready
-ACT0075,WOR021,automate,30,21.6,Ready
-ACT0076,WOR023,validate,28,15.1,Complete
-ACT0077,WOR014,monitor,10,18.2,In Review
-ACT0078,WOR014,automate,9,14.7,Complete
-ACT0079,WOR023,validate,11,17.3,Complete
-ACT0080,WOR010,prioritize,23,9.5,In Review
-ACT0081,WOR006,prioritize,15,23.8,Ready
-ACT0082,WOR021,monitor,17,17.6,Proposed
-ACT0083,WOR004,prioritize,41,4.3,In Review
-ACT0084,WOR006,monitor,7,6.6,Complete
-ACT0085,WOR009,monitor,31,13.7,Ready
-ACT0086,WOR027,escalate,20,11.9,Complete
-ACT0087,WOR015,prioritize,4,21.0,Ready
-ACT0088,WOR005,validate,22,18.6,Complete
-ACT0089,WOR012,prioritize,41,14.8,In Review
-ACT0090,WOR009,escalate,28,16.2,Proposed
-ACT0091,WOR032,prioritize,21,16.2,Proposed
-ACT0092,WOR009,escalate,35,8.7,Complete
-ACT0093,WOR017,prioritize,28,16.4,Proposed
-ACT0094,WOR005,escalate,3,13.2,Proposed
-ACT0095,WOR022,escalate,27,22.4,Complete
-ACT0096,WOR010,automate,40,14.2,Proposed
-ACT0097,WOR029,prioritize,5,15.9,Proposed
-ACT0098,WOR003,validate,13,23.4,Complete
-ACT0099,WOR022,automate,41,3.6,Complete
-ACT0100,WOR031,automate,23,19.4,In Review
-ACT0101,WOR020,escalate,34,9.6,Complete
-ACT0102,WOR018,automate,35,13.4,Ready
-ACT0103,WOR030,validate,31,24.0,In Review
-ACT0104,WOR008,prioritize,29,2.8,Complete
-ACT0105,WOR022,prioritize,24,6.3,Ready
-ACT0106,WOR007,validate,29,13.4,Ready
-ACT0107,WOR028,monitor,14,3.4,Ready
-ACT0108,WOR018,escalate,31,18.8,Proposed
-ACT0109,WOR014,monitor,28,12.9,In Review
-ACT0110,WOR006,automate,29,5.3,Proposed
-ACT0111,WOR029,validate,29,4.3,Ready
-ACT0112,WOR024,monitor,27,21.8,Complete
-ACT0113,WOR023,validate,28,15.6,Complete
-ACT0114,WOR013,validate,20,13.2,Ready
-ACT0115,WOR028,validate,24,17.4,Ready
-ACT0116,WOR009,automate,7,8.9,In Review
-ACT0117,WOR024,automate,26,6.8,Complete
-ACT0118,WOR022,monitor,33,12.5,Complete
-ACT0119,WOR023,prioritize,14,5.0,Complete
-ACT0120,WOR004,monitor,25,2.9,Complete
-ACT0121,WOR005,prioritize,37,23.6,Proposed
-ACT0122,WOR016,automate,22,9.9,Proposed
-ACT0123,WOR025,monitor,33,15.2,Ready
-ACT0124,WOR001,monitor,26,20.7,Ready
-ACT0125,WOR003,monitor,29,18.1,In Review
-ACT0126,WOR011,monitor,12,13.9,Complete
-ACT0127,WOR004,monitor,13,15.8,Proposed
-ACT0128,WOR004,automate,4,23.1,Proposed
-ACT0129,WOR006,automate,9,21.7,Ready
-ACT0130,WOR022,monitor,34,12.8,Proposed
-ACT0131,WOR002,validate,5,20.1,In Review
-ACT0132,WOR017,validate,12,2.8,Proposed
-ACT0133,WOR017,monitor,37,14.1,Complete
-ACT0134,WOR003,monitor,15,23.1,Complete
-ACT0135,WOR005,monitor,17,9.0,In Review
-ACT0136,WOR027,monitor,44,17.4,Proposed
-ACT0137,WOR009,monitor,43,15.5,Complete
-ACT0138,WOR028,prioritize,35,7.1,In Review
-ACT0139,WOR019,escalate,34,15.2,Complete
-ACT0140,WOR027,escalate,4,7.8,Proposed
-ACT0141,WOR017,escalate,4,23.1,Ready
-ACT0142,WOR014,escalate,13,15.8,Complete
-ACT0143,WOR005,prioritize,28,14.3,In Review
-ACT0144,WOR003,validate,6,9.9,In Review
-ACT0145,WOR008,escalate,17,10.9,Complete
-ACT0146,WOR015,prioritize,18,19.5,Ready
-ACT0147,WOR018,automate,14,22.2,Ready
-ACT0148,WOR030,prioritize,31,17.3,Complete
-ACT0149,WOR028,validate,21,21.2,Complete
-ACT0150,WOR030,automate,15,11.3,Ready
-ACT0151,WOR024,monitor,4,13.1,Ready
-ACT0152,WOR002,escalate,44,5.3,Ready
-ACT0153,WOR015,automate,8,8.6,Ready
-ACT0154,WOR010,prioritize,26,8.8,Complete
-ACT0155,WOR021,monitor,22,20.6,Proposed
-ACT0156,WOR030,prioritize,27,20.9,Complete
-ACT0157,WOR022,escalate,24,22.5,Complete
-ACT0158,WOR027,escalate,16,3.4,Proposed
-ACT0159,WOR002,validate,35,5.4,Proposed
-ACT0160,WOR011,automate,22,3.2,In Review
-ACT0161,WOR005,automate,22,4.9,Proposed
-ACT0162,WOR009,prioritize,41,21.1,In Review
-ACT0163,WOR030,validate,38,17.8,Ready
-ACT0164,WOR013,escalate,25,20.2,Ready
-ACT0165,WOR016,prioritize,31,22.7,Proposed
-ACT0166,WOR007,validate,13,22.5,Proposed
-ACT0167,WOR017,automate,39,5.3,In Review
-ACT0168,WOR005,escalate,10,2.3,Complete
-ACT0169,WOR023,monitor,40,20.7,Proposed
-ACT0170,WOR022,validate,12,17.9,Complete
-ACT0171,WOR011,validate,40,4.7,Proposed
-ACT0172,WOR002,automate,10,22.5,Proposed
-ACT0173,WOR010,automate,16,16.0,Proposed
-ACT0174,WOR003,monitor,21,2.8,In Review
-ACT0175,WOR018,validate,30,11.9,Ready
-ACT0176,WOR029,automate,19,16.8,Ready
-ACT0177,WOR006,automate,44,6.4,Proposed
-ACT0178,WOR013,automate,18,12.5,Complete
-ACT0179,WOR014,monitor,19,17.6,Complete
-ACT0180,WOR025,escalate,24,3.7,Complete
+action_id,experiment_id,action_type,description,effort_hours,hours_saved_weekly,expected_lift_pct,dependency,status
+ACT0001,EXP001,Worker playbook update,Promote winning branch into the reusable worker playbook,8.5,5.5,8.6,Worker prompt,Backlog
+ACT0002,EXP001,CRM instrumentation,Add event and handoff fields to the CRM sync,8.1,2.8,4.0,None,Ready
+ACT0003,EXP001,Signal enrichment,Add missing firmographic or intent field before scoring,3.0,3.0,1.5,Worker prompt,Ready
+ACT0004,EXP002,Alert workflow,Notify owner when guardrail breach blocks scale decision,9.2,3.2,3.7,None,Running
+ACT0005,EXP002,CRM instrumentation,Add event and handoff fields to the CRM sync,3.1,2.0,6.7,Sales SLA,Running
+ACT0006,EXP002,Signal enrichment,Add missing firmographic or intent field before scoring,7.9,3.7,2.4,CRM field,In review
+ACT0007,EXP003,Signal enrichment,Add missing firmographic or intent field before scoring,7.4,2.9,4.8,CRM field,Running
+ACT0008,EXP003,Worker playbook update,Promote winning branch into the reusable worker playbook,13.5,6.5,6.4,Signal feed,Running
+ACT0009,EXP003,CRM instrumentation,Add event and handoff fields to the CRM sync,7.8,3.0,5.3,Worker prompt,Running
+ACT0010,EXP004,Signal enrichment,Add missing firmographic or intent field before scoring,2.6,3.2,5.2,None,In review
+ACT0011,EXP004,CRM instrumentation,Add event and handoff fields to the CRM sync,7.3,2.7,6.5,None,Backlog
+ACT0012,EXP004,Worker playbook update,Promote winning branch into the reusable worker playbook,6.6,5.4,5.8,Sales SLA,Running
+ACT0013,EXP005,Signal enrichment,Add missing firmographic or intent field before scoring,2.9,2.9,4.3,Sales SLA,In review
+ACT0014,EXP005,CRM instrumentation,Add event and handoff fields to the CRM sync,3.7,4.1,5.7,Worker prompt,In review
+ACT0015,EXP005,Worker playbook update,Promote winning branch into the reusable worker playbook,10.5,4.1,6.4,Worker prompt,Running
+ACT0016,EXP006,Signal enrichment,Add missing firmographic or intent field before scoring,7.5,4.8,8.2,Sales SLA,Ready
+ACT0017,EXP006,CRM instrumentation,Add event and handoff fields to the CRM sync,7.8,2.5,3.5,Signal feed,Running
+ACT0018,EXP006,Routing automation,Create deterministic routing rule for qualified records,7.1,6.2,1.2,CRM field,Running
+ACT0019,EXP007,Worker playbook update,Promote winning branch into the reusable worker playbook,7.8,3.5,10.0,None,Running
+ACT0020,EXP007,Alert workflow,Notify owner when guardrail breach blocks scale decision,2.0,3.4,1.9,Worker prompt,Ready
+ACT0021,EXP007,CRM instrumentation,Add event and handoff fields to the CRM sync,4.7,2.8,5.2,Signal feed,Ready
+ACT0022,EXP008,CRM instrumentation,Add event and handoff fields to the CRM sync,4.2,3.2,4.9,Signal feed,Backlog
+ACT0023,EXP008,Routing automation,Create deterministic routing rule for qualified records,8.1,4.0,5.7,Sales SLA,Running
+ACT0024,EXP008,Worker playbook update,Promote winning branch into the reusable worker playbook,7.1,5.8,9.5,None,In review
+ACT0025,EXP009,Signal enrichment,Add missing firmographic or intent field before scoring,3.2,2.1,3.0,None,In review
+ACT0026,EXP009,Alert workflow,Notify owner when guardrail breach blocks scale decision,2.0,2.1,5.9,Worker prompt,Backlog
+ACT0027,EXP009,Routing automation,Create deterministic routing rule for qualified records,4.9,2.1,3.4,None,In review
+ACT0028,EXP010,Routing automation,Create deterministic routing rule for qualified records,7.9,5.1,5.1,Worker prompt,Backlog
+ACT0029,EXP010,CRM instrumentation,Add event and handoff fields to the CRM sync,4.0,3.6,10.2,CRM field,In review
+ACT0030,EXP010,Signal enrichment,Add missing firmographic or intent field before scoring,5.0,2.0,5.5,Sales SLA,Backlog
+ACT0031,EXP011,Routing automation,Create deterministic routing rule for qualified records,12.3,4.3,6.2,None,Running
+ACT0032,EXP011,CRM instrumentation,Add event and handoff fields to the CRM sync,2.0,4.5,1.8,Signal feed,Backlog
+ACT0033,EXP011,Signal enrichment,Add missing firmographic or intent field before scoring,5.3,3.5,4.1,Signal feed,Ready
+ACT0034,EXP012,Routing automation,Create deterministic routing rule for qualified records,11.5,5.2,5.6,Signal feed,Ready
+ACT0035,EXP012,Worker playbook update,Promote winning branch into the reusable worker playbook,10.8,4.5,6.1,None,Backlog
+ACT0036,EXP012,Signal enrichment,Add missing firmographic or intent field before scoring,5.8,1.0,3.2,Signal feed,Backlog
+ACT0037,EXP013,CRM instrumentation,Add event and handoff fields to the CRM sync,9.0,1.9,5.0,Signal feed,Running
+ACT0038,EXP013,Worker playbook update,Promote winning branch into the reusable worker playbook,9.2,6.9,6.6,Sales SLA,Ready
+ACT0039,EXP013,Alert workflow,Notify owner when guardrail breach blocks scale decision,3.6,1.8,1.2,Sales SLA,Running
+ACT0040,EXP014,Worker playbook update,Promote winning branch into the reusable worker playbook,8.4,5.0,7.9,None,Backlog
+ACT0041,EXP014,Routing automation,Create deterministic routing rule for qualified records,9.0,3.8,9.0,Sales SLA,Running
+ACT0042,EXP014,Alert workflow,Notify owner when guardrail breach blocks scale decision,5.2,2.2,3.2,CRM field,Backlog
+ACT0043,EXP015,CRM instrumentation,Add event and handoff fields to the CRM sync,6.3,4.7,4.3,None,Running
+ACT0044,EXP015,Routing automation,Create deterministic routing rule for qualified records,9.0,2.7,3.4,Worker prompt,Ready
+ACT0045,EXP015,Alert workflow,Notify owner when guardrail breach blocks scale decision,5.2,1.0,4.5,Sales SLA,In review
+ACT0046,EXP016,CRM instrumentation,Add event and handoff fields to the CRM sync,5.3,3.6,5.1,Sales SLA,Backlog
+ACT0047,EXP016,Alert workflow,Notify owner when guardrail breach blocks scale decision,5.3,2.3,8.1,Worker prompt,Ready
+ACT0048,EXP016,Routing automation,Create deterministic routing rule for qualified records,6.3,3.3,2.5,None,Ready
+ACT0049,EXP017,Routing automation,Create deterministic routing rule for qualified records,11.7,4.0,6.3,None,In review
+ACT0050,EXP017,Worker playbook update,Promote winning branch into the reusable worker playbook,13.3,3.3,5.3,Signal feed,Backlog
+ACT0051,EXP017,Alert workflow,Notify owner when guardrail breach blocks scale decision,4.1,1.0,1.3,Signal feed,In review
+ACT0052,EXP018,Alert workflow,Notify owner when guardrail breach blocks scale decision,2.4,3.6,5.6,Signal feed,Ready
+ACT0053,EXP018,Worker playbook update,Promote winning branch into the reusable worker playbook,6.3,6.5,7.1,Sales SLA,Ready
+ACT0054,EXP018,Routing automation,Create deterministic routing rule for qualified records,7.3,5.0,6.8,CRM field,Ready
+ACT0055,EXP019,CRM instrumentation,Add event and handoff fields to the CRM sync,4.9,3.3,1.2,CRM field,Backlog
+ACT0056,EXP019,Alert workflow,Notify owner when guardrail breach blocks scale decision,3.4,1.0,4.3,CRM field,Running
+ACT0057,EXP019,Signal enrichment,Add missing firmographic or intent field before scoring,6.5,1.8,6.8,Worker prompt,Ready
+ACT0058,EXP020,Routing automation,Create deterministic routing rule for qualified records,9.9,4.5,6.1,None,Backlog
+ACT0059,EXP020,Worker playbook update,Promote winning branch into the reusable worker playbook,6.6,6.0,6.7,Worker prompt,Ready
+ACT0060,EXP020,CRM instrumentation,Add event and handoff fields to the CRM sync,8.7,3.5,4.9,None,In review
+ACT0061,EXP021,CRM instrumentation,Add event and handoff fields to the CRM sync,2.1,4.4,3.0,Sales SLA,Running
+ACT0062,EXP021,Alert workflow,Notify owner when guardrail breach blocks scale decision,5.8,1.6,4.4,Signal feed,Running
+ACT0063,EXP021,Routing automation,Create deterministic routing rule for qualified records,11.6,5.0,6.0,Sales SLA,In review
+ACT0064,EXP022,Alert workflow,Notify owner when guardrail breach blocks scale decision,4.1,3.3,2.0,CRM field,Running
+ACT0065,EXP022,Routing automation,Create deterministic routing rule for qualified records,5.3,5.5,5.2,CRM field,Backlog
+ACT0066,EXP022,Worker playbook update,Promote winning branch into the reusable worker playbook,4.2,4.2,6.2,None,In review
+ACT0067,EXP023,Signal enrichment,Add missing firmographic or intent field before scoring,6.3,1.9,3.1,Sales SLA,In review
+ACT0068,EXP023,CRM instrumentation,Add event and handoff fields to the CRM sync,5.6,4.1,1.9,None,Ready
+ACT0069,EXP023,Routing automation,Create deterministic routing rule for qualified records,4.8,3.1,5.0,Sales SLA,Backlog
+ACT0070,EXP024,Worker playbook update,Promote winning branch into the reusable worker playbook,8.5,5.3,8.5,Worker prompt,Ready
+ACT0071,EXP024,Alert workflow,Notify owner when guardrail breach blocks scale decision,5.6,3.2,6.4,Signal feed,Running
+ACT0072,EXP024,Routing automation,Create deterministic routing rule for qualified records,8.3,3.3,6.2,Sales SLA,Backlog

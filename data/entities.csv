@@ -1,33 +1,25 @@
-entity_id,entity_name,segment,owner
-WOR001,Workflow 1,Watch,Product
-WOR002,Workflow 2,Strategic,Product
-WOR003,Workflow 3,Core,Revenue
-WOR004,Workflow 4,Strategic,Revenue
-WOR005,Workflow 5,Core,Product
-WOR006,Workflow 6,Growth,Revenue
-WOR007,Workflow 7,Core,Operations
-WOR008,Workflow 8,Strategic,Product
-WOR009,Workflow 9,Watch,Analytics
-WOR010,Workflow 10,Growth,Customer
-WOR011,Workflow 11,Growth,Operations
-WOR012,Workflow 12,Watch,Product
-WOR013,Workflow 13,Growth,Operations
-WOR014,Workflow 14,Strategic,Customer
-WOR015,Workflow 15,Watch,Revenue
-WOR016,Workflow 16,Core,Customer
-WOR017,Workflow 17,Growth,Product
-WOR018,Workflow 18,Growth,Customer
-WOR019,Workflow 19,Watch,Customer
-WOR020,Workflow 20,Watch,Customer
-WOR021,Workflow 21,Growth,Revenue
-WOR022,Workflow 22,Growth,Revenue
-WOR023,Workflow 23,Watch,Revenue
-WOR024,Workflow 24,Growth,Analytics
-WOR025,Workflow 25,Core,Analytics
-WOR026,Workflow 26,Strategic,Revenue
-WOR027,Workflow 27,Watch,Product
-WOR028,Workflow 28,Watch,Analytics
-WOR029,Workflow 29,Strategic,Product
-WOR030,Workflow 30,Growth,Analytics
-WOR031,Workflow 31,Strategic,Revenue
-WOR032,Workflow 32,Core,Operations
+experiment_id,motion,motion_name,persona,icp_tier,channel,owner,stage,start_date,end_date,hypothesis,control_leads,treatment_leads,control_meetings,treatment_meetings,control_opportunities,treatment_opportunities,control_pipeline,treatment_pipeline,median_speed_to_lead_minutes,confidence,guardrail_issues,next_action
+EXP001,Inbound,Inbound speed to lead,Growth leader,Mid market,CRM task automation,RevOps,Running,2026-01-09,2026-01-23,React to high intent form fills inside the first five minutes.,974,904,196,274,110,132,2599067,4980446,21,0.96,0,Prepare readout and promote if quality checks pass.
+EXP002,Outbound,Outbound AI SDR,Marketing ops,Growth,Event follow up,Sales systems,Running,2026-01-13,2026-01-27,Use account signals to personalize outbound sequencing.,936,834,144,106,74,54,2634005,1314932,11,0.81,1,Prepare readout and promote if quality checks pass.
+EXP003,Retargeting,Website visitor retargeting,Founder,Enterprise,Email plus LinkedIn,Lifecycle growth,Systemized,2026-01-17,2026-01-31,Turn anonymous high fit visits into routed follow up.,479,466,49,52,31,29,972083,759907,31,0.87,0,Audit weekly drift and keep playbook active.
+EXP004,Reactivation,Closed lost reactivation,Customer success,Mid market,Phone plus email,Product analytics,Running,2026-01-21,2026-02-04,Reopen dormant demand with new trigger based plays.,400,449,32,67,21,33,891085,1493628,3,0.71,0,Run another cycle with a larger matched cohort.
+EXP005,Expansion,Expansion signal mining,RevOps leader,Growth,Website handoff,Growth engineering,Readout,2026-01-25,2026-02-08,Use product and CRM signals to surface expansion candidates.,423,442,57,83,30,41,1193641,2677416,24,0.75,1,Run another cycle with a larger matched cohort.
+EXP006,Events,Event no show recovery,VP Sales,Enterprise,CRM task automation,RevOps,Running,2026-01-29,2026-02-12,Recover no show demand with automated follow up.,570,542,51,39,26,19,563171,643803,39,0.83,0,Prepare readout and promote if quality checks pass.
+EXP007,Inbound,Inbound speed to lead,Growth leader,Mid market,Event follow up,Sales systems,Systemized,2026-02-02,2026-02-16,React to high intent form fills inside the first five minutes.,594,540,137,177,69,93,1752813,3618220,3,0.79,0,Audit weekly drift and keep playbook active.
+EXP008,Outbound,Outbound AI SDR,Marketing ops,Growth,Email plus LinkedIn,Lifecycle growth,Readout,2026-02-06,2026-02-20,Use account signals to personalize outbound sequencing.,871,867,122,158,69,70,1628821,1835652,31,0.87,0,Prepare readout and promote if quality checks pass.
+EXP009,Retargeting,Website visitor retargeting,Founder,Enterprise,Phone plus email,Product analytics,Systemized,2026-02-10,2026-02-24,Turn anonymous high fit visits into routed follow up.,752,859,95,122,47,63,1207165,2577616,8,0.82,2,Fix source and routing guardrails before scale.
+EXP010,Reactivation,Closed lost reactivation,Customer success,Mid market,Website handoff,Growth engineering,Readout,2026-02-14,2026-02-28,Reopen dormant demand with new trigger based plays.,976,1004,112,105,55,51,2627225,3243117,21,0.96,0,Prepare readout and promote if quality checks pass.
+EXP011,Expansion,Expansion signal mining,RevOps leader,Growth,CRM task automation,RevOps,Running,2026-02-18,2026-03-04,Use product and CRM signals to surface expansion candidates.,974,1074,162,181,81,82,4108464,5099524,15,0.96,0,Prepare readout and promote if quality checks pass.
+EXP012,Events,Event no show recovery,VP Sales,Enterprise,Event follow up,Sales systems,Systemized,2026-02-22,2026-03-08,Recover no show demand with automated follow up.,634,624,62,52,30,24,609763,707246,16,0.82,1,Audit weekly drift and keep playbook active.
+EXP013,Inbound,Inbound speed to lead,Growth leader,Mid market,Email plus LinkedIn,Lifecycle growth,Readout,2026-02-26,2026-03-12,React to high intent form fills inside the first five minutes.,489,487,97,187,61,90,2380371,2832742,13,0.83,1,Prepare readout and promote if quality checks pass.
+EXP014,Outbound,Outbound AI SDR,Marketing ops,Growth,Phone plus email,Product analytics,Design,2026-03-02,2026-03-16,Use account signals to personalize outbound sequencing.,849,915,106,137,73,70,1736807,2793897,23,0.94,0,Prepare readout and promote if quality checks pass.
+EXP015,Retargeting,Website visitor retargeting,Founder,Enterprise,Website handoff,Growth engineering,Running,2026-03-06,2026-03-20,Turn anonymous high fit visits into routed follow up.,658,599,72,89,40,40,1468279,1444748,16,0.76,2,Fix source and routing guardrails before scale.
+EXP016,Reactivation,Closed lost reactivation,Customer success,Mid market,CRM task automation,RevOps,Design,2026-03-10,2026-03-24,Reopen dormant demand with new trigger based plays.,419,490,37,52,20,25,1063150,988005,3,0.86,2,Fix source and routing guardrails before scale.
+EXP017,Expansion,Expansion signal mining,RevOps leader,Growth,Event follow up,Sales systems,Systemized,2026-03-14,2026-03-28,Use product and CRM signals to surface expansion candidates.,516,497,62,82,36,37,1884214,2658310,11,0.86,0,Audit weekly drift and keep playbook active.
+EXP018,Events,Event no show recovery,VP Sales,Enterprise,Email plus LinkedIn,Lifecycle growth,Running,2026-03-18,2026-04-01,Recover no show demand with automated follow up.,335,437,25,41,15,24,353973,500741,25,0.70,3,Fix source and routing guardrails before scale.
+EXP019,Inbound,Inbound speed to lead,Growth leader,Mid market,Phone plus email,Product analytics,Design,2026-03-22,2026-04-05,React to high intent form fills inside the first five minutes.,785,789,160,283,102,149,2453565,4375416,18,0.74,1,Run another cycle with a larger matched cohort.
+EXP020,Outbound,Outbound AI SDR,Marketing ops,Growth,Website handoff,Growth engineering,Running,2026-03-26,2026-04-09,Use account signals to personalize outbound sequencing.,641,580,75,154,50,69,1613199,1954749,3,0.82,1,Prepare readout and promote if quality checks pass.
+EXP021,Retargeting,Website visitor retargeting,Founder,Enterprise,CRM task automation,RevOps,Running,2026-03-30,2026-04-13,Turn anonymous high fit visits into routed follow up.,442,572,47,71,26,35,730329,1137785,17,0.81,1,Prepare readout and promote if quality checks pass.
+EXP022,Reactivation,Closed lost reactivation,Customer success,Mid market,Event follow up,Sales systems,Running,2026-04-03,2026-04-17,Reopen dormant demand with new trigger based plays.,591,623,58,47,33,29,1970251,2079501,17,0.93,0,Prepare readout and promote if quality checks pass.
+EXP023,Expansion,Expansion signal mining,RevOps leader,Growth,Email plus LinkedIn,Lifecycle growth,Readout,2026-04-07,2026-04-21,Use product and CRM signals to surface expansion candidates.,591,554,75,78,42,42,2675435,2153773,29,0.82,2,Fix source and routing guardrails before scale.
+EXP024,Events,Event no show recovery,VP Sales,Enterprise,Phone plus email,Product analytics,Running,2026-04-11,2026-04-25,Recover no show demand with automated follow up.,887,897,65,79,36,48,954627,1187669,27,0.89,1,Prepare readout and promote if quality checks pass.

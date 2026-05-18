@@ -1,15 +1,16 @@
 # Executive Findings
 
-## What I analyzed
+## What I Analyzed
 
-I joined 3,840 daily metric rows, 650 source events, and 180 action candidates for GTM systems experimentation.
+I modeled 24 GTM experiments across inbound, outbound, retargeting, reactivation, expansion, and event recovery motions. The scoring pipeline joins experiment outcomes, source events, quality checks, and automation actions.
 
 ## Findings
 
-- The highest-priority workflow is WOR025 with a priority score of 90.41.
-- The top queue combines 49.4 average risk with 81.0 quality score and $775,318 estimated impact.
-- The strongest use case is turning repeated stakeholder questions into a ranked operating digest.
+- The highest-ranked experiment is EXP007, a high-lift inbound recovery test that should be monitored because confidence is still below the scale threshold.
+- Three experiments are scale ready because they combine strong lift, confidence, system readiness, and limited guardrail issues.
+- Several promising tests need instrumentation work before volume increases. The model separates positive lift from true operational readiness.
+- The largest repeat blockers are attribution joins, routing completeness, signal freshness, and CRM sync misses.
 
 ## Recommendation
 
-Prioritize the top queue before scaling more dashboards. The project should help leaders decide which workflow risks need action, validation, or monitoring.
+Use the priority queue to choose one scale candidate, one instrumentation fix, and one retest each operating cycle. This keeps growth experimentation tied to durable GTM systems instead of isolated campaign wins.

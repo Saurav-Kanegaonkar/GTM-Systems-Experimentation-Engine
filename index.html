@@ -5,48 +5,113 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>GTM Systems Experimentation Engine</title>
   <link rel="stylesheet" href="src/styles.css">
-<style>:root{--bg:#eef6ff;--accent:#2563eb;--ink:#111827}</style></head>
+</head>
 <body>
-  <main class="shell">
-    <header class="hero">
-      <p>GTM systems experimentation</p>
-      <h1>GTM Systems Experimentation Engine</h1>
-      <span>Decision artifact for GTM systems experimentation: source-style data, ranked analysis, and recommendations built around workflow-level operating signals.</span>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">GTM growth engineering workbench</p>
+        <h1>GTM Systems Experimentation Engine</h1>
+        <p class="lede">A decision system for ranking GTM experiments, finding funnel failure modes, and turning winning tests into repeatable automation.</p>
+      </div>
+      <div class="status-strip" aria-label="System status">
+        <span>Data source: synthetic</span>
+        <span>Model: deterministic</span>
+        <span>Mode: portfolio artifact</span>
+      </div>
     </header>
-    <section class="metrics">
-      <article><small>Source rows</small><strong>4.2K+</strong><em>modeled</em></article>
-      <article><small>Risk queue</small><strong>25</strong><em>ranked</em></article>
-      <article><small>Prep saved</small><strong>6 hrs</strong><em>weekly</em></article>
-      <article><small>Decision lanes</small><strong>3</strong><em>ready</em></article>
-    </section>
-    <section class="grid">
-      <article class="panel">
-        <p class="kicker">Analytical queue</p>
-        <h2>Highest priority workflow signals</h2>
-        <table>
-          <thead><tr><th>Signal</th><th>Owner</th><th>Metric</th><th>Action</th></tr></thead>
-          <tbody>
-            <tr><td>Coverage risk</td><td>Ops</td><td>High</td><td>Escalate before review</td></tr>
-            <tr><td>Metric variance</td><td>Analytics</td><td>Watch</td><td>Validate source definition</td></tr>
-            <tr><td>Growth pocket</td><td>Business</td><td>Strong</td><td>Prioritize next sprint</td></tr>
-          </tbody>
-        </table>
-      </article>
-      <article class="panel memo">
-        <p class="kicker">Executive finding</p>
-        <h2>What the data says</h2>
-        <p>The strongest recommendations appear when performance, operational readiness, and measurement quality overlap.</p>
-        <p>The project turns repeated stakeholder questions into a ranked operating queue instead of another static KPI page.</p>
-      </article>
-    </section>
-    <section class="panel">
-      <p class="kicker">Recommendations</p>
-      <div class="recs">
-        <article><b>1</b><span>Prioritize high-value segments where risk and opportunity overlap.</span></article>
-        <article><b>2</b><span>Use source checks before scaling the recommendation into recurring reporting.</span></article>
-        <article><b>3</b><span>Convert the ranked queue into a stakeholder-ready operating digest.</span></article>
+
+    <nav class="tabs" aria-label="Workbench surfaces">
+      <button class="tab active" data-view="control">Control Room</button>
+      <button class="tab" data-view="lab">Experiment Lab</button>
+      <button class="tab" data-view="guardrails">Systems Guardrails</button>
+    </nav>
+
+    <section id="control" class="view active" aria-labelledby="control-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Surface 1</p>
+          <h2 id="control-heading">Executive Control Room</h2>
+        </div>
+        <p>Prioritize which GTM motions should scale, pause, retest, or move through instrumentation fixes.</p>
+      </div>
+      <div id="summary-metrics" class="metric-grid"></div>
+      <div class="workspace-grid">
+        <section class="panel wide">
+          <div class="panel-title">
+            <h3>Ranked experiment queue</h3>
+            <span id="queue-count"></span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Experiment</th>
+                  <th>Motion</th>
+                  <th>Decision</th>
+                  <th>Lift</th>
+                  <th>Readiness</th>
+                  <th>Owner</th>
+                </tr>
+              </thead>
+              <tbody id="priority-rows"></tbody>
+            </table>
+          </div>
+        </section>
+        <section class="panel">
+          <div class="panel-title">
+            <h3>Decision mix</h3>
+            <span>Live from model output</span>
+          </div>
+          <div id="decision-bars" class="bars"></div>
+        </section>
       </div>
     </section>
+
+    <section id="lab" class="view" aria-labelledby="lab-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Surface 2</p>
+          <h2 id="lab-heading">Experiment Lab</h2>
+        </div>
+        <p>Inspect hypotheses, treatment versus control outcomes, confidence, and the next operating action.</p>
+      </div>
+      <div id="experiment-cards" class="experiment-grid"></div>
+    </section>
+
+    <section id="guardrails" class="view" aria-labelledby="guardrails-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Surface 3</p>
+          <h2 id="guardrails-heading">Systems Guardrails</h2>
+        </div>
+        <p>Find the source quality issues and automation fixes that decide whether an experiment can become a durable GTM system.</p>
+      </div>
+      <div class="workspace-grid">
+        <section class="panel">
+          <div class="panel-title">
+            <h3>Quality checks</h3>
+            <span id="quality-health"></span>
+          </div>
+          <div id="quality-list" class="quality-list"></div>
+        </section>
+        <section class="panel wide">
+          <div class="panel-title">
+            <h3>Engineering action queue</h3>
+            <span>Sorted by lift per hour</span>
+          </div>
+          <div id="action-list" class="action-list"></div>
+        </section>
+      </div>
+      <section class="panel event-panel">
+        <div class="panel-title">
+          <h3>Signal failure modes</h3>
+          <span>High severity source events</span>
+        </div>
+        <div id="event-list" class="event-list"></div>
+      </section>
+    </section>
   </main>
+  <script src="src/app.js"></script>
 </body>
 </html>

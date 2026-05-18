@@ -2,6 +2,6 @@
 
 - Project: GTM Systems Experimentation Engine
 - GitHub: https://github.com/Saurav-Kanegaonkar/GTM-Systems-Experimentation-Engine
-- Status: complete
+- Status: upgraded
 - Resume Link Ready: Yes
-- Last update: Reworked to locked pipeline standards with multiple data sources, analysis artifacts, scripts, screenshot, and distinct artifact framing.
+- Last update: Rebuilt as a data-driven GTM experimentation workbench with synthetic generation, scoring model, executive control room, experiment lab, systems guardrails, and updated documentation.

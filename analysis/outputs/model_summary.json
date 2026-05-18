@@ -1,0 +1,9 @@
+{
+  "experiment_count": 24,
+  "scale_ready": 3,
+  "fix_instrumentation": 5,
+  "weekly_hours_saved": 258.8,
+  "pipeline_modeled": 53058843.0,
+  "top_experiment": "EXP007",
+  "top_decision": "Monitor"
+}

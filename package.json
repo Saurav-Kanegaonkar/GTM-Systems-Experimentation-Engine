@@ -1,6 +1,7 @@
 {
   "scripts": {
-    "start": "python3 -m http.server 4173",
+    "start": "python3 -m http.server 8899",
+    "generate": "python3 scripts/generate_synthetic_data.py",
     "analyze": "python3 scripts/score_operating_data.py"
   }
 }
